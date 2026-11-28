@@ -10,16 +10,20 @@ group are not automatically downloaded by repo.
 
     <remote name="oe"          alias="origin"  fetch="https://github.com/openembedded" />
     <remote name="yocto"       alias="origin"  fetch="https://git.yoctoproject.org" />
-    <remote name="agherzan"    alias="origin"  fetch="https://github.com/agherzan" />
+    <remote name="rpi"         alias="origin"  fetch="https://github.com/agherzan" />
     <remote name="openavr"     alias="origin"  fetch="https://github.com/openavr" />
 
-    <project name="manifest-openavr"      path="."                    remote="openavr"    groups="src"  revision="main" />
+    <project name="manifest-openavr"    path="."                      remote="openavr"    groups="src"  revision="main" />
 
-    <project name="poky"                  path="oe/poky"              remote="yocto"      groups="oe"   revision="master" />
-    <project name="meta-openembedded"     path="oe/meta-oe"           remote="oe"         groups="oe"   revision="master" />
-    <project name="meta-arm"              path="oe/meta-arm"          remote="yocto"      groups="oe"   revision="master"  />
-    <project name="meta-ti"               path="oe/meta-ti"           remote="yocto"      groups="oe"   revision="master"  />
-    <project name="meta-raspberrypi"      path="oe/meta-raspberrypi"  remote="agherzan"   groups="oe"   revision="master" />
-    <project name="meta-openavr"          path="oe/meta-openavr"      remote="openavr"    groups="oe"   revision="main" />
+    <project name="bitbake"             path="oe/bitbake"             remote="oe"         groups="oe"   revision="master" />
+    <project name="openembedded-core"   path="oe/oe-core"             remote="oe"         groups="oe"   revision="master" />
+    <project name="meta-openembedded"   path="oe/meta-oe"             remote="oe"         groups="oe"   revision="master" />
+    <project name="meta-yocto"          path="oe/meta-yocto"          remote="yocto"      groups="oe"   revision="master" />
+    <project name="yocto-docs"          path="oe/yocto-docs"          remote="yocto"      groups="oe"   revision="master" />
+    <project name="meta-arm"            path="oe/meta-arm"            remote="yocto"      groups="oe"   revision="master" />
+    <project name="meta-ti"             path="oe/meta-ti"             remote="yocto"      groups="oe"   revision="master" />
+    <project name="meta-raspberrypi"    path="oe/meta-raspberrypi"    remote="rpi"        groups="oe"   revision="master" />
+
+    <project name="meta-openavr"        path="oe/meta-openavr"        remote="openavr"    groups="oe"   revision="main" />
 
 </manifest>
